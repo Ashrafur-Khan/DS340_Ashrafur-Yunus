@@ -1,0 +1,42 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "approved_drug_target",
+  "dataset_name": "approved_drug_target",
+  "dataset_size": 6664838,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/alimotahharynia/approved_drug_target@40cf2d6c2a20b80d0b0abbb2cf10ad49a16c03f3/approved_drug_target.json": {
+      "num_bytes": 6854709,
+      "checksum": null
+    }
+  },
+  "download_size": 6854709,
+  "features": {
+    "sequence": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "smiles": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 13519547,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 6664838,
+      "num_examples": 9398,
+      "dataset_name": "approved_drug_target"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
